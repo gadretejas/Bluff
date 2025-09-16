@@ -1,0 +1,76 @@
+# ---- Python build & cache ----
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+ENV/
+env.bak/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+*.hypothesis/
+.pytest_cache/
+
+# Jupyter / IPython
+.ipynb_checkpoints
+*.ipynb
+
+# Environment variables / secrets
+.envrc
+.env.local
+.env.*.local
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Optional UI build artifacts (future web/desktop UI)
+node_modules/
+frontend/dist/
+*.map
+
+# Optional packaged binaries (e.g., PyInstaller)
+*.spec
+*.exe
+*.app
+*.dmg
+
+# Optional local database/cache files
+*.sqlite3
+*.db
+
+# Optional temporary files
+*.tmp
+*.bak
+*.old

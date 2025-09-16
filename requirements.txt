@@ -1,0 +1,5 @@
+# --- Runtime dependencies ---
+# (the game currently uses only Python's standard library: no external runtime deps)
+
+# --- Development & testing (optional) ---
+pytest>=7.0
